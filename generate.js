@@ -38,6 +38,19 @@ const allPages = data.posts.filter(p => p.type === 'page' && p.status === 'publi
 // Dates de publication : celles de l'export Ghost, sans retouche.
 // (Jusqu'au 12/09/2026, elles etaient reparties artificiellement sur les 3 mois
 // precedant la generation ; supprime une fois les dates retirees de l'affichage.)
+// Nouveaux articles (decembre 2026) : content-nouveaux.json, active par NF_MODE.
+//   NF_MODE=preview : seuls les 12 nouveaux articles sont ecrits (noindex), listings intacts.
+//   NF_MODE=publish : les nouveaux articles rejoignent accueil, rubriques et pages liees.
+const NF_MODE = process.env.NF_MODE || '';
+const nfPosts = [];
+if (NF_MODE) {
+  for (const n of JSON.parse(fs.readFileSync(path.join(ROOT, 'content-nouveaux.json'), 'utf8'))) {
+    n.nf = true;
+    postTagByPostId.set(n.id, [data.tags.find(t => t.slug === n.tag)]);
+    nfPosts.push(n);
+    allPosts.push(n);
+  }
+}
 allPosts.sort((a, b) => new Date(b.published_at) - new Date(a.published_at));
 
 // slug -> local relative path (from site root), used to rewrite internal __GHOST_URL__ links
@@ -772,7 +785,12 @@ function buildArticlePage(post) {
       { '@type': 'ListItem', position: tag ? 3 : 2, name: post.title, item: `${SITE.domain}/${canonicalPath}` }
     ]
   };
-  const extraHead = `<script type="application/ld+json">${JSON.stringify(articleSchema)}</script>\n        <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`;
+  let extraHead = `<script type="application/ld+json">${JSON.stringify(articleSchema)}</script>\n        <script type="application/ld+json">${JSON.stringify(breadcrumbSchema)}</script>`;
+  if (post.nf) {
+    const q = s => s.replace(/"/g, '&quot;');
+    extraHead += `\n        <meta property="og:type" content="article">\n        <meta property="og:site_name" content="${SITE.title}">\n        <meta property="og:locale" content="fr_FR">\n        <meta property="og:title" content="${q(post.title)}">\n        <meta property="og:description" content="${q(excerpt)}">\n        <meta property="og:url" content="${SITE.domain}/${canonicalPath}">\n        <meta property="og:image" content="${absImg}">\n        <meta name="twitter:card" content="summary_large_image">`;
+    if (NF_MODE === 'preview') extraHead += '\n        <meta name="robots" content="noindex, nofollow">';
+  }
 
   return `${head(`${post.title} — ${SITE.title}`, excerpt || SITE.description, true, canonicalPath, extraHead)}
 ${header(true)}
@@ -937,6 +955,12 @@ function write(filePath, html) {
 
 // ---- Write files ----
 fs.mkdirSync(path.join(ROOT, 'articles'), { recursive: true });
+
+if (NF_MODE === 'preview') {
+  for (const post of nfPosts) write(path.join(ROOT, 'articles', post.slug + '.html'), buildArticlePage(post));
+  console.log('apercu : ' + nfPosts.length + ' articles ecrits (noindex), listings non touches');
+  process.exit(0);
+}
 
 {
   const indexPages = paginate(allPosts.slice(3));

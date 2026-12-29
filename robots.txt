@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neybras-family.com/sitemap.xml
