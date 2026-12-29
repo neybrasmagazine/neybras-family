@@ -176,6 +176,7 @@ const export_ = require('../content-export.json').db[0].data.posts;
 const titleBySlug = Object.fromEntries(export_.map(p => [p.slug, p.title]));
 const pageLinks = { 'calculateur-vacances-famille': ['calculateur-vacances-famille', 'Calculateur de budget vacances en famille'] };
 
+const IMG = {"aide-sociale-directe-600-dh-janvier-2027":"pexels-cottonbro-7118214","impot-revenu-fiche-de-paie-2027":"pexels-karola-g-7680748","cheque-garantie-clinique-interdit":"pexels-tara-winstead-7722602","ia-devoirs-quatre-regles":"pexels-eye4dtail-374918","daam-sakane-indivision-premier-logement":"pexels-jakubzerdzicki-28914932","massar-connexion-mot-de-passe":"pexels-diva-plavalaguna-6937871","ecole-pionniere-effets-pour-votre-enfant":"pexels-karola-g-6958563","dossier-sante-partage-projet-loi-52-26":"pexels-cottonbro-6862446-1","anxiete-scolaire-adolescent-signes":"pexels-cottonbro-4098229","ecole-privee-contrat-assurance":"pexels-ron-lach-9870226","photo-enfant-donnees-personnelles":"pexels-markusspiske-4439901","sorties-nature-rabat-marrakech-tanger":"pexels-zakk-w-2150587326-35979213"};
 const out = A.map((a, i) => {
   let html = `<p class="nf-rubrique"><em>${inline(a.rubrique)}</em></p>\n<p class="nf-chapo"><strong>${inline(a.chapo)}</strong></p>\n`;
   for (const p of a.body) {
@@ -198,7 +199,7 @@ const out = A.map((a, i) => {
   return {
     id: 'nf-' + a.slug, title: a.title, slug: a.slug, tag: a.tag, type: 'post', status: 'published',
     html, plaintext: plain, custom_excerpt: a.rubrique,
-    feature_image: `__GHOST_URL__/content/images/2026/12/nf-${a.slug}.png`,
+    feature_image: `__GHOST_URL__/content/images/2026/04/${IMG[a.slug]}.jpg`,
     published_at: `2026-12-29T10:${String(59 - i).padStart(2, '0')}:00.000Z`
   };
 });
