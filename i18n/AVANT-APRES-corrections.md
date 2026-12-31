@@ -122,3 +122,30 @@ Appliquées en local (FR + EN). Rien commité ni publié.
 - **Après (FR)** : La loi n° 59-21 relative à l'enseignement scolaire, qui a remplacé la loi 06-00, encadre les établissements privés ; plusieurs de ses dispositions n'entrent en vigueur qu'avec la publication de leurs textes d'application (art. 113).
 - **Après (EN)** : Law no. 59-21 on school education, which replaced law 06-00, regulates private schools; several of its provisions only take effect once their implementing texts are published (art. 113).
 
+
+# Points 12 et 14
+
+## Point 14
+- Fichiers : content-export.json×1, articles/calendrier-vaccinal-enfant-maroc-vaccins.html×2 · dico EN : 1
+- **Avant (FR)** : Le programme national d'immunisation couvre gratuitement 11 maladies : BCG, hépatite B, diphtérie, tétanos, coqueluche, polio, rougeole, rubéole, oreillons, pneumocoque. Bilans de santé à 9 mois, 18 mois, 3 ans, 6 ans et 12 ans. Calendrier complet et lieux de vaccination.
+- **Après (FR)** : Le programme national d'immunisation couvre gratuitement douze maladies ciblées. Bilans de santé à 9 mois, 18 mois, 3 ans, 6 ans et 12 ans. Calendrier complet et lieux de vaccination.
+- **Après (EN)** : The national immunisation programme covers twelve targeted diseases free of charge. Health check-ups at 9 months, 18 months, 3 years, 6 years and 12 years. Full schedule and vaccination locations.
+
+## Point 14
+- Fichiers : content-export.json×3, articles/calendrier-vaccinal-enfant-maroc-vaccins.html×1 · dico EN : 1
+- **Avant (FR)** : Il couvre 11 maladies et s'administre principalement
+- **Après (FR)** : Il couvre douze maladies ciblées et s'administre principalement
+- **Après (EN)** : It covers twelve targeted diseases and is mainly administered
+
+## Point 14
+- Fichiers : generate.js×1, categorie-sante-bien-etre.html×1, page-4.html×1 · dico EN : 1
+- **Avant (FR)** : Le programme national de vaccination couvre 11 maladies, gratuitement, de la naissance au bac.
+- **Après (FR)** : Le programme national de vaccination couvre douze maladies, gratuitement, de la naissance au bac.
+- **Après (EN)** : covers twelve diseases, free of charge
+
+## Point 12
+- Fichiers : content-nouveaux.json×2, scripts/build-nouveaux.js×1, articles/cheque-garantie-clinique-interdit.html×1 · dico EN : 1
+- **Avant (FR)** : Gardez votre calme et demandez l’exigence par écrit. Réclamez une facture détaillée et conservez chaque reçu. Vous pouvez signaler les faits au ministère de la Santé ou saisir le parquet, comme le recommande le Conseil de la concurrence. En cas d’urgence, les soins passent d’abord.
+- **Après (FR)** : Gardez votre calme et demandez une facture détaillée, puis conservez chaque reçu. Vous pouvez signaler les faits au ministère de la Santé ou saisir le parquet. En cas d’urgence, les soins passent d’abord.
+- **Après (EN)** : Stay calm and ask for an itemised invoice, then keep every receipt. You can report the facts to the Ministry of Health or refer the matter to the public prosecutor's office. In an emergency, treatment comes first.
+

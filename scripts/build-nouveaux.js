@@ -41,7 +41,7 @@ const A = [
 `La scène se joue souvent à l’accueil, dans l’inquiétude. Un proche attend, et l’on vous demande un chèque « juste au cas où ». Cette pratique est interdite. L’article 544 du Code pénal la vise. En cas de tiers payant, la loi 131-13 interdit aussi d’exiger une provision au-delà de la part restant à la charge du patient.`,
 `Il faut distinguer deux gestes. Régler par chèque des soins facturés reste possible. Remettre un chèque en garantie ne l’est pas.`,
 `Le sujet est revenu au premier plan le 21 décembre 2026. Le ministre de la Santé, Youns Bjijou, a promis de combattre les chèques de garantie et les sommes réclamées hors facturation. Le ministère veut aussi accélérer la révision de la tarification de référence, qui sert de base aux remboursements.`,
-`Gardez votre calme et demandez l’exigence par écrit. Réclamez une facture détaillée et conservez chaque reçu. Vous pouvez signaler les faits au ministère de la Santé ou saisir le parquet, comme le recommande le Conseil de la concurrence. En cas d’urgence, les soins passent d’abord.`,
+`Gardez votre calme et demandez une facture détaillée, puis conservez chaque reçu. Vous pouvez signaler les faits au ministère de la Santé ou saisir le parquet. En cas d’urgence, les soins passent d’abord.`,
 `@mention Information générale, qui ne remplace pas un conseil juridique.`]
 },
 {

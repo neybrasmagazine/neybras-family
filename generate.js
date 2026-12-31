@@ -316,7 +316,7 @@ const EXCERPTS = {
   'budget-familial-maroc-methodes-outils': "Selon le HCP, l'alimentation et le logement absorbent l'essentiel du budget des ménages marocains. Ce que ce constat national révèle sur la vraie marge de manœuvre des familles.",
   // Jamais couverts par la relecture — à confirmer à l'occasion, pas de statistique
   // contestée dans ceux-là donc appliqués par défaut :
-  'calendrier-vaccinal-enfant-maroc-vaccins': "Le programme national de vaccination couvre 11 maladies, gratuitement, de la naissance au bac. Le calendrier complet des rendez-vous à ne jamais manquer.",
+  'calendrier-vaccinal-enfant-maroc-vaccins': "Le programme national de vaccination couvre douze maladies, gratuitement, de la naissance au bac. Le calendrier complet des rendez-vous à ne jamais manquer.",
   'outils-numeriques-reussite-scolaire-recherche': "Les outils numériques améliorent-ils vraiment les résultats scolaires ? La recherche répond — mais à une condition précise que peu de familles respectent.",
   // Vérifié : chantier réglementaire réel (BAM) mais toujours en cours, pas "acté" —
   // "tournant historique" aurait surpromis. Voir source ajoutée en bas de l'article.

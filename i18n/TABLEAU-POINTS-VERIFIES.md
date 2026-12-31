@@ -42,3 +42,10 @@ Textes officiels lus (PDF, extraits de texte faits en local) :
 - Les presses citées (Le360) sont des sources secondaires ; pour les points ◐ et « non vérifié », il faut une lecture du texte officiel (Bulletin officiel, ANAM, ministère de la Santé) avant de corriger.
 - Textes extraits conservés localement dans `i18n/sources-officielles/` (exclus de git, non publiés) : à supprimer si vous préférez.
 - Non traités dans cette passe (hors santé/école/famille) : loi 15-18, art. 184 du Code du travail, chiffres non sourcés.
+
+## Compléments du 31 déc. 2026 (points 12, 14, 15)
+| # | Verdict | Source | Proposition (non appliquée) |
+|---|---|---|---|
+| 12 | Nom, titre et date ✔ ; « promis de combattre… » ✔ ; TNR ✔ ; « comme le recommande le Conseil de la concurrence » **non vérifié** ; « demandez l'exigence par écrit » conseil non sourcé | [Le Matin, 21/12/2026](https://lematin.ma/societe/cliniques-privees-bjijou-recadre-les-pratiques-financieres-illegales/382291) ; [Ecoactu, 24/12/2026](https://ecoactu.ma/cliniques-privees-le-ministere-de-la-sante-declare-la-guerre-aux-cheques-de-garantie-et-aux-frais-occultes/) | Retirer « comme le recommande le Conseil de la concurrence » ; remplacer « demandez l'exigence par écrit » par « demandez une facture détaillée » |
+| 14 | ✘ « 11 maladies » : l'officiel dit **douze** ; la liste de 10 n'a pas de source officielle | [sante.gov.ma, 20/04/2026](https://www.sante.gov.ma/Pages/communiqu%C3%A9s.aspx?communiqueID=487) : « prévenir douze maladies ciblées » | Remplacer « 11 » par « douze » (article, méta, JSON-LD, rubrique Santé, accueil p.4, EN) ; retirer l'énumération de la méta |
+| 15 | ✔ | [onde.ma/centre-decoute-2511](https://www.onde.ma/centre-decoute-2511) : « numéro vert « 0800002511 » ou le numéro court 2511 » | Aucune ; on peut ajouter le numéro vert |
