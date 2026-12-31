@@ -127,7 +127,7 @@ const A = [
  chapo: `On choisit une école avec le cœur. On signe son contrat avec les yeux grands ouverts.`,
  body: [
 `Depuis la rentrée 2023-2024, un contrat-type sert de référence entre les familles et les écoles privées. Il porte sur la scolarité, les frais d’inscription, l’assurance et les services comme le transport ou la cantine. Demandez-le, lisez-le avant de payer et gardez-en un exemplaire signé.`,
-`L’assurance mérite une attention particulière. La loi 06-00 oblige l’établissement à assurer tous ses élèves contre les accidents scolaires et à informer les tuteurs des clauses du contrat. Demandez ce qui est couvert, et jusqu’à quel montant.`,
+`L’assurance mérite une attention particulière. Les établissements privés doivent veiller à ce que tous leurs élèves soient couverts contre les accidents scolaires et informer les parents des garanties du contrat (loi 59-21, art. 39). Demandez ce qui est couvert, et jusqu’à quel montant.`,
 `Un impayé ne doit pas prendre la scolarité de l’enfant en otage. Le contrat-type écarte la rétention des bulletins et des certificats de départ pour un différend financier.`,
 `En cas de désaccord, écrivez d’abord à la direction, avec vos reçus. Si le litige persiste, saisissez la direction provinciale de l’Éducation nationale.`,
 `@mention Information générale, qui ne remplace pas un conseil juridique.`]

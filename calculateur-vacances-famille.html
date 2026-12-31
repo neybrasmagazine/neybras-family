@@ -8,6 +8,9 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Estimez en 2 minutes le budget réel de vos vacances en famille au Maroc : destination, nombre d'enfants, durée du séjour, type d'hébergement. Calculateur gratuit avec suggestion d'épargne mensuelle.">
         <link rel="canonical" href="https://neybras-family.com/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="fr" href="https://neybras-family.com/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="en" href="https://neybras-family.com/en/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="x-default" href="https://neybras-family.com/calculateur-vacances-famille">
         <link rel="icon" type="image/png" href="images/favicon.png">
         <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
         <link rel="manifest" href="site.webmanifest">
@@ -45,14 +48,14 @@
              commencent par "vac-". Ne jamais styler body/* directement : ça
              déborderait sur le reste de la page une fois ce bloc dans un gabarit Crefto. */
           #nf-vacances{
-            --mauve:#7A5268;
-            --mauve-dark:#5E3E50;
-            --plum:#3B2430;
+            --mauve:#4A5FC9;
+            --mauve-dark:#3A4BA8;
+            --plum:#1F2340;
             --grey:#D9D9D9;
-            --grey-line:#E7E1DE;
-            --sand:#C9A15C;
+            --grey-line:#DDE2EE;
+            --sand:#CE56B2;
             --sage:#6B8F71;
-            --cream:#FAF6F3;
+            --cream:#F2F4F7;
             --white:#FFFFFF;
           }
 
@@ -85,7 +88,7 @@
             letter-spacing: 0.14em;
             text-transform: uppercase;
             color: var(--mauve);
-            background: rgba(122,82,104,0.08);
+            background: rgba(74, 95, 201,0.08);
             padding: 6px 12px;
             border-radius: 100px;
             margin-bottom: 18px;
@@ -102,7 +105,7 @@
 
           #nf-vacances p.vac-sub{
             font-size: 15px;
-            color: #7A6B72;
+            color: #6B7090;
             margin: 0 0 28px;
             line-height: 1.5;
           }
@@ -181,7 +184,7 @@
             border: 1.5px solid var(--grey-line);
           }
           #nf-vacances .vac-toggle-row .vac-label{ font-size: 13.5px; font-weight: 600; color: var(--plum); }
-          #nf-vacances .vac-toggle-row .vac-hint{ font-size: 12px; color: #8A7B81; margin-top: 2px; }
+          #nf-vacances .vac-toggle-row .vac-hint{ font-size: 12px; color: #6B7090; margin-top: 2px; }
 
           #nf-vacances .vac-switch{ position: relative; width: 44px; height: 26px; flex-shrink: 0; }
           #nf-vacances .vac-switch input{ opacity: 0; width: 0; height: 0; }
@@ -215,7 +218,7 @@
             font-weight: 700;
             letter-spacing: 0.1em;
             text-transform: uppercase;
-            color: #8A7B81;
+            color: #6B7090;
             margin-bottom: 6px;
           }
           #nf-vacances .vac-result-number{
@@ -233,7 +236,7 @@
             gap: 24px;
             margin-top: 10px;
             font-size: 13px;
-            color: #7A6B72;
+            color: #6B7090;
           }
           #nf-vacances .vac-breakdown b{ color: var(--plum); font-weight: 700; }
 
@@ -260,7 +263,7 @@
             font-weight: 700;
             color: var(--mauve);
             text-decoration: none;
-            border-bottom: 1.5px solid rgba(122,82,104,0.3);
+            border-bottom: 1.5px solid rgba(74, 95, 201,0.3);
             padding-bottom: 1px;
           }
 
@@ -287,7 +290,7 @@
                             <a class="navbar-brand d-flex align-items-center" href="/">
                                 <img src="images/favicon.png" alt="Neybras Family" width="40" height="40" style="border-radius:6px;">
                                 <span class="d-inline-block ms-15px lh-14">
-                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#7A5268;">Neybras Family</span>
+                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#4A5FC9;">Neybras Family</span>
                                     <span class="d-block fs-11 text-uppercase opacity-6" style="letter-spacing:2px;">Magazine</span>
                                 </span>
                             </a>
@@ -306,7 +309,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/calculateur-vacances-famille" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -325,7 +328,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/calculateur-vacances-famille" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                             </ul>
                         </div>
                         <div class="text-center elements-social social-icon-style-04">

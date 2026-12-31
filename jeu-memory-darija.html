@@ -8,6 +8,9 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="Un jeu de mémoire gratuit pour retrouver les paires de mots darija en famille : fruits, objets du quotidien, émotions, membres de la famille. À jouer à deux, parents et enfants, directement dans le navigateur.">
         <link rel="canonical" href="https://neybras-family.com/jeu-memory-darija">
+        <link rel="alternate" hreflang="fr" href="https://neybras-family.com/jeu-memory-darija">
+        <link rel="alternate" hreflang="en" href="https://neybras-family.com/en/jeu-memory-darija">
+        <link rel="alternate" hreflang="x-default" href="https://neybras-family.com/jeu-memory-darija">
         <link rel="icon" type="image/png" href="images/favicon.png">
         <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
         <link rel="manifest" href="site.webmanifest">
@@ -45,14 +48,14 @@
              body/*  directement ici : ça déborderait sur le reste de la page
              une fois ce bloc collé dans une page Crefto existante. */
           #nf-memory{
-            --mauve: #7A5268;
-            --mauve-dark: #5E3E50;
-            --mauve-light: #A87D93;
+            --mauve: #4A5FC9;
+            --mauve-dark: #3A4BA8;
+            --mauve-light: #7185EB;
             --gris: #D9D9D9;
-            --gris-clair: #F4F1F3;
-            --creme: #FBF9FA;
-            --encre: #2E2430;
-            --or-doux: #C9A26B;
+            --gris-clair: #F2F4F7;
+            --creme: #F2F4F7;
+            --encre: #1F2340;
+            --or-doux: #CE56B2;
           }
 
           #nf-memory, #nf-memory *{ box-sizing: border-box; }
@@ -92,7 +95,7 @@
           #nf-memory .mem-sub{
             font-family: 'Helvetica Neue', Arial, sans-serif;
             font-size: 14.5px;
-            color: #6b5c66;
+            color: #4B5070;
             max-width: 420px;
             margin: 0 auto;
             line-height: 1.5;
@@ -116,7 +119,7 @@
             font-size: 11px;
             letter-spacing: 1.5px;
             text-transform: uppercase;
-            color: #9b8a94;
+            color: #6B7090;
           }
 
           #nf-memory .mem-board{
@@ -236,7 +239,7 @@
           #nf-memory .mem-win-overlay{
             position: fixed;
             inset:0;
-            background: rgba(46,36,48,0.55);
+            background: rgba(31, 35, 64,0.55);
             display:none;
             align-items:center;
             justify-content:center;
@@ -263,7 +266,7 @@
           #nf-memory .mem-win-card p{
             font-family: 'Helvetica Neue', Arial, sans-serif;
             font-size: 14px;
-            color: #6b5c66;
+            color: #4B5070;
             line-height: 1.5;
             margin: 0 0 12px;
           }
@@ -271,7 +274,7 @@
             font-family: 'Helvetica Neue', Arial, sans-serif;
             font-size: 13px;
             color: var(--mauve-dark);
-            background: rgba(122,82,104,.08);
+            background: rgba(74, 95, 201,.08);
             border-radius: 999px;
             padding: 8px 16px;
             display: inline-block;
@@ -334,7 +337,7 @@
                             <a class="navbar-brand d-flex align-items-center" href="/">
                                 <img src="images/favicon.png" alt="Neybras Family" width="40" height="40" style="border-radius:6px;">
                                 <span class="d-inline-block ms-15px lh-14">
-                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#7A5268;">Neybras Family</span>
+                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#4A5FC9;">Neybras Family</span>
                                     <span class="d-block fs-11 text-uppercase opacity-6" style="letter-spacing:2px;">Magazine</span>
                                 </span>
                             </a>
@@ -353,7 +356,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/jeu-memory-darija" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -372,7 +375,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/jeu-memory-darija" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                             </ul>
                         </div>
                         <div class="text-center elements-social social-icon-style-04">
@@ -668,7 +671,7 @@
             const dpr = Math.min(window.devicePixelRatio || 1, 2);
             const w = canvas.width = canvas.clientWidth * dpr;
             const h = canvas.height = canvas.clientHeight * dpr;
-            const colors = ['#7A5268', '#C9A26B', '#E4B7C4', '#FBF9FA'];
+            const colors = ['#4A5FC9', '#CE56B2', '#8CD8FF', '#F2F4F7'];
             const count = 90;
             const particles = Array.from({ length: count }, () => ({
               x: w / 2 + (Math.random() - 0.5) * 60,

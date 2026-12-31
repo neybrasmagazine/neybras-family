@@ -1,0 +1,401 @@
+{
+ "inscription reste confirmée côté UI même si l": [
+  "a-propos.html",
+  "articles/aide-sociale-directe-600-dh-janvier-2027.html",
+  "articles/anxiete-scolaire-adolescent-signes.html",
+  "articles/autorite-parentale-wilaya-tutelle-maroc.html",
+  "articles/budget-familial-maroc-methodes-outils.html",
+  "articles/calendrier-vaccinal-enfant-maroc-vaccins.html",
+  "articles/cheque-garantie-clinique-interdit.html",
+  "articles/competences-futures-enfant-maroc.html",
+  "articles/confiance-en-soi-enfant-maroc.html",
+  "articles/congelation-ovocytes-maroc-preservation-fertilite.html",
+  "articles/cout-education-privee-maroc-budget.html",
+  "articles/creativite-enfant-activites-intelligence.html",
+  "articles/cyberharcelement-enfants-maroc-protection.html",
+  "articles/daam-sakane-indivision-premier-logement.html",
+  "articles/divorce-maroc-moudawana-procedures-droits.html",
+  "articles/dossier-sante-partage-projet-loi-52-26.html",
+  "articles/ecole-pionniere-effets-pour-votre-enfant.html",
+  "articles/ecole-privee-contrat-assurance.html",
+  "articles/education-numerique-maroc-etat-lieux.html",
+  "articles/epargne-enfants-maroc-placements-strategie.html",
+  "articles/equilibre-travail-famille-maroc-strategies.html",
+  "articles/erreurs-financieres-familles-maroc-pieges.html",
+  "articles/escapades-familiales-maroc-budget-3000-mad.html",
+  "articles/etudes-etranger-maroc-guide-preparation.html",
+  "articles/finance-patrimoine-familial-maroc-strategies.html",
+  "articles/fintech-maroc-mobile-banking-crowdfunding.html",
+  "articles/garde-enfants-hadana-maroc-conditions.html",
+  "articles/heritage-succession-droit-musulman-maroc.html",
+  "articles/ia-devoirs-quatre-regles.html",
+  "articles/impot-revenu-fiche-de-paie-2027.html",
+  "articles/intelligence-artificielle-maroc-etat-lieux.html",
+  "articles/langlais-pour-lenfant-la-competence-cle-du-futur.html",
+  "articles/massar-connexion-mot-de-passe.html",
+  "articles/nutrition-familiale-maroc-petit-budget.html",
+  "articles/orientation-bac-universite-publique-privee-maroc.html",
+  "articles/outils-numeriques-reussite-scolaire-recherche.html",
+  "articles/pension-alimentaire-nafaqa-maroc-calcul.html",
+  "articles/photo-enfant-donnees-personnelles.html",
+  "articles/reduire-charges-foyer-maroc-astuces-economies.html",
+  "articles/responsabilite-ecoles-privees-maroc-accidents.html",
+  "articles/sorties-nature-rabat-marrakech-tanger.html",
+  "articles/strategie-financiere-famille-maroc-plan.html",
+  "articles/week-ends-nature-casablanca-escapades-famille.html",
+  "categorie-droit.html",
+  "categorie-education.html",
+  "categorie-finance.html",
+  "categorie-lifestyle-famille.html",
+  "categorie-sante-bien-etre.html",
+  "categorie-tech.html",
+  "categorie-voyage-decouverte.html",
+  "index.html",
+  "le-magazine.html",
+  "mentions-legales.html",
+  "orientation-post-bac-maroc-2026-guide-complet.html",
+  "page-2.html",
+  "page-3.html",
+  "page-4.html",
+  "partenaires.html"
+ ],
+ "Merci ! Vérifiez votre boîte mail pour confirmer votre inscription.": [
+  "a-propos.html",
+  "articles/aide-sociale-directe-600-dh-janvier-2027.html",
+  "articles/anxiete-scolaire-adolescent-signes.html",
+  "articles/autorite-parentale-wilaya-tutelle-maroc.html",
+  "articles/budget-familial-maroc-methodes-outils.html",
+  "articles/calendrier-vaccinal-enfant-maroc-vaccins.html",
+  "articles/cheque-garantie-clinique-interdit.html",
+  "articles/competences-futures-enfant-maroc.html",
+  "articles/confiance-en-soi-enfant-maroc.html",
+  "articles/congelation-ovocytes-maroc-preservation-fertilite.html",
+  "articles/cout-education-privee-maroc-budget.html",
+  "articles/creativite-enfant-activites-intelligence.html",
+  "articles/cyberharcelement-enfants-maroc-protection.html",
+  "articles/daam-sakane-indivision-premier-logement.html",
+  "articles/divorce-maroc-moudawana-procedures-droits.html",
+  "articles/dossier-sante-partage-projet-loi-52-26.html",
+  "articles/ecole-pionniere-effets-pour-votre-enfant.html",
+  "articles/ecole-privee-contrat-assurance.html",
+  "articles/education-numerique-maroc-etat-lieux.html",
+  "articles/epargne-enfants-maroc-placements-strategie.html",
+  "articles/equilibre-travail-famille-maroc-strategies.html",
+  "articles/erreurs-financieres-familles-maroc-pieges.html",
+  "articles/escapades-familiales-maroc-budget-3000-mad.html",
+  "articles/etudes-etranger-maroc-guide-preparation.html",
+  "articles/finance-patrimoine-familial-maroc-strategies.html",
+  "articles/fintech-maroc-mobile-banking-crowdfunding.html",
+  "articles/garde-enfants-hadana-maroc-conditions.html",
+  "articles/heritage-succession-droit-musulman-maroc.html",
+  "articles/ia-devoirs-quatre-regles.html",
+  "articles/impot-revenu-fiche-de-paie-2027.html",
+  "articles/intelligence-artificielle-maroc-etat-lieux.html",
+  "articles/langlais-pour-lenfant-la-competence-cle-du-futur.html",
+  "articles/massar-connexion-mot-de-passe.html",
+  "articles/nutrition-familiale-maroc-petit-budget.html",
+  "articles/orientation-bac-universite-publique-privee-maroc.html",
+  "articles/outils-numeriques-reussite-scolaire-recherche.html",
+  "articles/pension-alimentaire-nafaqa-maroc-calcul.html",
+  "articles/photo-enfant-donnees-personnelles.html",
+  "articles/reduire-charges-foyer-maroc-astuces-economies.html",
+  "articles/responsabilite-ecoles-privees-maroc-accidents.html",
+  "articles/sorties-nature-rabat-marrakech-tanger.html",
+  "articles/strategie-financiere-famille-maroc-plan.html",
+  "articles/week-ends-nature-casablanca-escapades-famille.html",
+  "categorie-droit.html",
+  "categorie-education.html",
+  "categorie-finance.html",
+  "categorie-lifestyle-famille.html",
+  "categorie-sante-bien-etre.html",
+  "categorie-tech.html",
+  "categorie-voyage-decouverte.html",
+  "index.html",
+  "le-magazine.html",
+  "mentions-legales.html",
+  "orientation-post-bac-maroc-2026-guide-complet.html",
+  "page-2.html",
+  "page-3.html",
+  "page-4.html",
+  "partenaires.html"
+ ],
+ " nuits": [
+  "calculateur-vacances-famille.html"
+ ],
+ " nuit": [
+  "calculateur-vacances-famille.html"
+ ],
+ " mois": [
+  "calculateur-vacances-famille.html"
+ ],
+ "emoji représentatif": [
+  "jeu-memory-darija.html"
+ ],
+ "utilisateur a demandé moins d": [
+  "jeu-memory-darija.html"
+ ],
+ "Nouveau téléchargement guide orientation 2026 — ": [
+  "orientation-post-bac-maroc-2026-guide-complet.html"
+ ],
+ "Face à un problème à résoudre, tu préfères…": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Calculer, démontrer, structurer un raisonnement": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Négocier, organiser, trouver le bon compromis": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Argumenter et défendre un point de vue": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Observer le corps humain et agir concrètement": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Fabriquer, réparer, expérimenter avec les mains": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Imaginer, raconter, créer une image": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Ta matière préférée au lycée ?": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Mathématiques ou Physique-Chimie": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Économie et Gestion": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Arts plastiques, Français ou Langues": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Le rythme d'études qui te correspond le mieux ?": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Long et exigeant, sans problème (CPGE, ingénieur)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Un mélange théorie/pratique, avec des stages": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Des études longues, beaucoup de lecture": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Encadré et exigeant, avec de la pratique clinique": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Court et très concret, vite sur le terrain": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Libre et créatif, avec de l'expérimentation": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Ce qui te motive le plus dans un futur métier ?": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Résoudre des problèmes complexes": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Diriger, entreprendre, prendre des responsabilités": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Défendre une cause, avoir un impact social": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Aider les autres au quotidien, concrètement": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "La sécurité de l'emploi et un vrai savoir-faire": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Exprimer une vision, créer quelque chose d'unique": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Étudier à l'étranger, pour toi c'est…": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Un vrai projet — je vise une grande école internationale": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Une option si l'occasion se présente (business school)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Peu probable, je préfère le système francophone marocain": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Pas une priorité, je veux exercer au Maroc": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Oui, pour m'ouvrir à d'autres univers créatifs": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Dans 10 ans, tu te vois plutôt…": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Ingénieur(e) ou chercheur(euse)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "À la tête de ta propre entreprise": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Médecin, pharmacien(ne) ou soignant(e)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Créatif(ve), dans la communication ou les médias": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Profil Scientifique & Ingénieur": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Tu raisonnes par la logique et tu n'as pas peur des études longues. Les filières techniques et scientifiques exigeantes sont ton terrain naturel.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "ENSA / ENSAM — écoles d'ingénieurs": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "FST — Facultés des Sciences et Techniques": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Écoles d'ingénieurs privées (EMSI, EMINES, EHEI)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "ISCAE / HEM / ESCA — écoles de commerce": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "FSJES — Économie et Gestion": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Tu argumentes, tu lis, tu défends des idées. Le droit et les sciences humaines te donneront le cadre pour porter une cause.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Facultés de Droit (FSJES)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "King Fahd Tanger — traduction/interprétariat": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Profil Santé & Soin": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Aider concrètement, au contact des gens, c'est ce qui te fait avancer. Les métiers de la santé sont faits pour toi.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Médecine / Pharmacie / Dentaire": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "ISPITS — instituts paramédicaux": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "UM6SS Casablanca (médecine privée)": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Facultés des Sciences de la Santé": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Tu veux du concret, un vrai savoir-faire et une insertion rapide. Les formations techniques courtes te mèneront droit au but.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "BTS et instituts techniques spécialisés": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Profil Créatif & Communication": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Tu vois le monde à travers une idée, une image, une histoire à raconter. La création et la communication sont ton terrain de jeu.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Écoles d'art et de design": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Communication et médias": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Programmes créatifs à l'étranger": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Question ${current + 1} / ${questions.length}": [
+  "quiz-orientation-post-bac-2026.html",
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Voir mon résultat": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Suivant": [
+  "quiz-orientation-post-bac-2026.html",
+  "quiz-routine-skincare-ado.html"
+ ],
+ "envoi ci-dessous sert uniquement à collecter l": [
+  "quiz-orientation-post-bac-2026.html",
+  "quiz-routine-skincare-ado.html"
+ ],
+ "On a aussi noté ton email — tu recevras nos prochaines ressources orientation.": [
+  "quiz-orientation-post-bac-2026.html"
+ ],
+ "Quel âge a ton ado ?": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "12 à 15 ans": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Comment décrirais-tu sa peau ?": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Sa préoccupation principale en ce moment ?": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Coups de soleil ou peau qui tiraille après la plage/piscine": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Ses habitudes actuelles côté soin de la peau ?": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Il/elle a déjà essayé plusieurs produits sans grand résultat": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Toi, en tant que parent, tu préfères…": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "L'accompagner vers une routine un peu plus poussée": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "L'aider à retrouver confiance en sa peau": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Éviter les dégâts du soleil sur le long terme": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Pas besoin de sur-médicaliser : sa peau va bien. Quelques gestes simples suffisent pour installer de bonnes habitudes, sans pression.": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Crème hydratante légère": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Les petits boutons font partie de l'adolescence — pas de panique. Une routine douce et régulière aide sa peau sans l'agresser ni la sur-traiter.": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Soin ciblé léger sur les zones à imperfections": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Hydratant non comédogène + protection solaire le jour": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Vu son mode de vie ou sa sensibilité, l'enjeu principal est de bien la protéger du soleil, dès maintenant et sur la durée.": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Crème solaire SPF50, à renouveler toutes les 2h en exposition": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Question ${current + 1}": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Voir sa routine": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "Question ${questions.length} / ${questions.length}": [
+  "quiz-routine-skincare-ado.html"
+ ],
+ "On a aussi noté ton email — tu recevras nos prochaines ressources bien-être.": [
+  "quiz-routine-skincare-ado.html"
+ ]
+}

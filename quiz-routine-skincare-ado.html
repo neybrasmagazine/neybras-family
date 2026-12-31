@@ -8,6 +8,9 @@
         <meta name="viewport" content="width=device-width,initial-scale=1.0" />
         <meta name="description" content="En 2 minutes, découvre la routine skincare adaptée à ton ado (10 ans et plus) : minimaliste, anti-imperfections en douceur ou protection solaire prioritaire. Reçois le guide complet gratuit par email.">
         <link rel="canonical" href="https://neybras-family.com/quiz-routine-skincare-ado">
+        <link rel="alternate" hreflang="fr" href="https://neybras-family.com/quiz-routine-skincare-ado">
+        <link rel="alternate" hreflang="en" href="https://neybras-family.com/en/quiz-routine-skincare-ado">
+        <link rel="alternate" hreflang="x-default" href="https://neybras-family.com/quiz-routine-skincare-ado">
         <link rel="icon" type="image/png" href="images/favicon.png">
         <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
         <link rel="manifest" href="site.webmanifest">
@@ -45,14 +48,14 @@
              Ne jamais styler body/* directement : ça déborderait sur le reste
              de la page une fois ce bloc collé dans une page Crefto existante. */
           #nf-skinquiz{
-            --mauve: #7A5268;
-            --mauve-dark: #5E3E50;
-            --mauve-light: #A87D93;
+            --mauve: #4A5FC9;
+            --mauve-dark: #3A4BA8;
+            --mauve-light: #7185EB;
             --gris: #D9D9D9;
-            --gris-clair: #F4F1F3;
-            --creme: #FBF9FA;
-            --encre: #2E2430;
-            --or-doux: #C9A26B;
+            --gris-clair: #F2F4F7;
+            --creme: #F2F4F7;
+            --encre: #1F2340;
+            --or-doux: #CE56B2;
             --display: 'Georgia', 'Iowan Old Style', serif;
             --body: 'Helvetica Neue', Arial, sans-serif;
           }
@@ -93,7 +96,7 @@
           #nf-skinquiz p.sk-sub{
             text-align:center;
             font-size: 14.5px;
-            color: #6b5c66;
+            color: #4B5070;
             max-width: 420px;
             margin: 0 auto 26px;
             line-height: 1.5;
@@ -117,7 +120,7 @@
           }
           #nf-skinquiz .sk-progress-label{
             font-size: 12px;
-            color: #9b8a94;
+            color: #6B7090;
             text-align:center;
             margin-bottom: 26px;
           }
@@ -125,7 +128,7 @@
           #nf-skinquiz .sk-card{
             background: #fff;
             border-radius: 16px;
-            box-shadow: 0 1px 2px rgba(46,36,48,0.05), 0 12px 32px rgba(46,36,48,0.08);
+            box-shadow: 0 1px 2px rgba(31, 35, 64,0.05), 0 12px 32px rgba(31, 35, 64,0.08);
             padding: 30px 26px;
             position:relative;
           }
@@ -170,7 +173,7 @@
           #nf-skinquiz .sk-opt input:checked + label{
             border-color: var(--mauve);
             border-left-color: var(--mauve);
-            background: rgba(122,82,104,0.06);
+            background: rgba(74, 95, 201,0.06);
             font-weight: 600;
           }
           #nf-skinquiz .sk-opt input:focus-visible + label{
@@ -187,7 +190,7 @@
           }
           #nf-skinquiz .sk-btn-text{
             background:none; border:none;
-            color: #9b8a94;
+            color: #6B7090;
             font-family: var(--body);
             font-size: 14px;
             cursor:pointer;
@@ -231,7 +234,7 @@
             color: var(--mauve-dark);
             margin: 6px 0 8px;
           }
-          #nf-skinquiz .sk-gate-head p{ color:#6b5c66; font-size:14px; margin:0; }
+          #nf-skinquiz .sk-gate-head p{ color:#4B5070; font-size:14px; margin:0; }
 
           #nf-skinquiz .sk-envelope-zone{ display:flex; justify-content:center; margin: 22px 0 20px; }
           #nf-skinquiz .sk-envelope{ width:180px; height:120px; position:relative; }
@@ -261,7 +264,7 @@
             opacity:0; transform: translateY(6px);
             transition: opacity .4s ease .25s, transform .4s ease .25s;
             display:flex; align-items:center; justify-content:center;
-            font-size:10.5px; color:#9b8a94; text-align:center; padding:4px;
+            font-size:10.5px; color:#6B7090; text-align:center; padding:4px;
           }
           #nf-skinquiz .sk-envelope.sk-opened .sk-env-card{ opacity:1; transform:none; }
 
@@ -277,7 +280,7 @@
           }
           #nf-skinquiz .sk-form-row input:focus-visible{ outline: 2px solid var(--mauve); outline-offset:1px; }
 
-          #nf-skinquiz .sk-consent{ font-size: 12px; color:#9b8a94; line-height:1.5; margin: 4px 0 18px; }
+          #nf-skinquiz .sk-consent{ font-size: 12px; color:#6B7090; line-height:1.5; margin: 4px 0 18px; }
 
           #nf-skinquiz .sk-result-icon{
             width:60px; height:60px; border-radius:50%;
@@ -292,7 +295,7 @@
             text-align:center; color: var(--mauve-dark);
             margin: 0 0 10px;
           }
-          #nf-skinquiz .sk-result-desc{ text-align:center; color:#6b5c66; font-size:14.5px; margin:0 0 22px; line-height:1.55; }
+          #nf-skinquiz .sk-result-desc{ text-align:center; color:#4B5070; font-size:14.5px; margin:0 0 22px; line-height:1.55; }
           #nf-skinquiz .sk-result-steps{
             background: var(--gris-clair);
             border-radius: 12px;
@@ -316,7 +319,7 @@
             display:flex; align-items:center; justify-content:center;
             margin-top: 1px;
           }
-          #nf-skinquiz .sk-sent-note{ text-align:center; font-size:12.5px; color:#9b8a94; margin-top:4px; }
+          #nf-skinquiz .sk-sent-note{ text-align:center; font-size:12.5px; color:#6B7090; margin-top:4px; }
 
           @media (prefers-reduced-motion: reduce){
             #nf-skinquiz .sk-screen.sk-active{ animation:none; }
@@ -339,7 +342,7 @@
                             <a class="navbar-brand d-flex align-items-center" href="/">
                                 <img src="images/favicon.png" alt="Neybras Family" width="40" height="40" style="border-radius:6px;">
                                 <span class="d-inline-block ms-15px lh-14">
-                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#7A5268;">Neybras Family</span>
+                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#4A5FC9;">Neybras Family</span>
                                     <span class="d-block fs-11 text-uppercase opacity-6" style="letter-spacing:2px;">Magazine</span>
                                 </span>
                             </a>
@@ -358,7 +361,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                    <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/quiz-routine-skincare-ado" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                                 </ul>
                             </div>
                         </div>
@@ -377,7 +380,7 @@
 <li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle & Famille</a></li>
 <li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Voyage & Découverte</a></li>
 <li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
-                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li>
+                                <li class="nav-item"><a href="a-propos" class="nav-link">À propos</a></li><li class="nav-item nf-lang" data-nf-lang="1"><span class="nf-lang-cur" aria-current="true">FR</span><span class="nf-lang-sep" aria-hidden="true">|</span><a href="/en/quiz-routine-skincare-ado" class="nf-lang-link" lang="en" hreflang="en" aria-label="Read this page in English">EN</a></li>
                             </ul>
                         </div>
                         <div class="text-center elements-social social-icon-style-04">

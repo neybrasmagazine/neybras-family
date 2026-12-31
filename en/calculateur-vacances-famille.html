@@ -1,0 +1,559 @@
+<!DOCTYPE html><html class="no-js" lang="en"><head>
+        <title>Family holidays in Morocco: how much does it really cost? | Neybras Family</title>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="author" content="Neybras Family">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <meta name="description" content="Estimate in 2 minutes the real budget for your family holiday in Morocco: destination, number of children, length of stay, type of accommodation. Free calculator with a monthly savings suggestion.">
+        <link rel="canonical" href="https://neybras-family.com/en/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="fr" href="https://neybras-family.com/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="en" href="https://neybras-family.com/en/calculateur-vacances-famille">
+        <link rel="alternate" hreflang="x-default" href="https://neybras-family.com/calculateur-vacances-famille">
+        
+        
+        
+        <link rel="icon" type="image/png" href="/images/favicon.png">
+        <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+        <link rel="manifest" href="/site.webmanifest">
+
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://neybras-family.com/en/calculateur-vacances-famille">
+        <meta property="og:site_name" content="Neybras Family">
+        <meta property="og:locale" content="en_US">
+        <meta property="og:title" content="How much does your family holiday really cost?">
+        <meta property="og:description" content="Destination, number of children, duration, accommodation: estimate your family holiday budget in Morocco in 2 minutes, free of charge.">
+        <meta property="og:image" content="https://neybras-family.com/images/calculateur-vacances-famille-cover.webp">
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin="">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+        <link rel="stylesheet" href="/css/vendors.min.css">
+        <link rel="stylesheet" href="/css/icon.min.css">
+        <link rel="stylesheet" href="/css/style.min.css">
+        <link rel="stylesheet" href="/css/responsive.min.css">
+        <link rel="stylesheet" href="/demos/magazine/magazine.css">
+        <link rel="stylesheet" href="/css/ghost-content.css">
+        <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-E6F112PTL2"></script>
+        <script>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+          gtag('config', 'G-E6F112PTL2');
+        </script>
+
+        <style>
+          /* Calculateur "vacances en famille" — entièrement scopé sous #nf-vacances
+             pour ne jamais entrer en collision avec le Bootstrap/Crafto du site
+             (qui définit déjà .card, .group-label, .switch, .result comme classes
+             potentiellement globales). Toutes les classes propres au calculateur
+             commencent par "vac-". Ne jamais styler body/* directement : ça
+             déborderait sur le reste de la page une fois ce bloc dans un gabarit Crefto. */
+          #nf-vacances{
+            --mauve:#4A5FC9;
+            --mauve-dark:#3A4BA8;
+            --plum:#1F2340;
+            --grey:#D9D9D9;
+            --grey-line:#DDE2EE;
+            --sand:#CE56B2;
+            --sage:#6B8F71;
+            --cream:#F2F4F7;
+            --white:#FFFFFF;
+          }
+
+          #nf-vacances, #nf-vacances *{ box-sizing: border-box; }
+
+          #nf-vacances{
+            font-family: 'Inter', sans-serif;
+            background: var(--cream);
+            color: var(--plum);
+            display: flex;
+            justify-content: center;
+            padding: 40px 16px 56px;
+          }
+
+          #nf-vacances .vac-card{
+            width: 100%;
+            max-width: 640px;
+            background: var(--white);
+            border-radius: 20px;
+            padding: 36px 32px 32px;
+            box-shadow: 0 1px 2px rgba(59,36,48,0.04), 0 12px 32px rgba(59,36,48,0.06);
+          }
+
+          #nf-vacances .vac-eyebrow{
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--mauve);
+            background: rgba(74, 95, 201,0.08);
+            padding: 6px 12px;
+            border-radius: 100px;
+            margin-bottom: 18px;
+          }
+
+          #nf-vacances h1.vac-title{
+            font-family: 'Fraunces', serif;
+            font-weight: 600;
+            font-size: 28px;
+            line-height: 1.25;
+            margin: 0 0 8px;
+            color: var(--plum);
+          }
+
+          #nf-vacances p.vac-sub{
+            font-size: 15px;
+            color: #6B7090;
+            margin: 0 0 28px;
+            line-height: 1.5;
+          }
+
+          #nf-vacances .vac-group{ margin-bottom: 24px; }
+          #nf-vacances .vac-group-label{
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--mauve-dark);
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+          }
+          #nf-vacances .vac-group-label span.vac-value{
+            font-weight: 700;
+            color: var(--plum);
+            font-family: 'Fraunces', serif;
+            font-size: 15px;
+          }
+
+          #nf-vacances .vac-seg{ display: grid; grid-template-columns: repeat(4,1fr); gap: 8px; }
+          #nf-vacances .vac-seg button{
+            border: 1.5px solid var(--grey-line);
+            background: var(--cream);
+            color: var(--plum);
+            border-radius: 12px;
+            padding: 10px 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 12.5px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            line-height: 1.3;
+          }
+          #nf-vacances .vac-seg button.vac-active{
+            background: var(--mauve);
+            border-color: var(--mauve);
+            color: var(--white);
+          }
+          #nf-vacances .vac-seg-3{ grid-template-columns: repeat(3,1fr); }
+
+          #nf-vacances input[type=range]{
+            width: 100%;
+            -webkit-appearance: none;
+            height: 6px;
+            border-radius: 3px;
+            background: var(--grey-line);
+            outline: none;
+          }
+          #nf-vacances input[type=range]::-webkit-slider-thumb{
+            -webkit-appearance: none;
+            width: 22px; height: 22px;
+            border-radius: 50%;
+            background: var(--mauve);
+            border: 3px solid var(--white);
+            box-shadow: 0 1px 4px rgba(59,36,48,0.35);
+            cursor: pointer;
+          }
+          #nf-vacances input[type=range]::-moz-range-thumb{
+            width: 22px; height: 22px;
+            border-radius: 50%;
+            background: var(--mauve);
+            border: 3px solid var(--white);
+            box-shadow: 0 1px 4px rgba(59,36,48,0.35);
+            cursor: pointer;
+          }
+
+          #nf-vacances .vac-toggle-row{
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--cream);
+            border-radius: 12px;
+            padding: 12px 14px;
+            border: 1.5px solid var(--grey-line);
+          }
+          #nf-vacances .vac-toggle-row .vac-label{ font-size: 13.5px; font-weight: 600; color: var(--plum); }
+          #nf-vacances .vac-toggle-row .vac-hint{ font-size: 12px; color: #6B7090; margin-top: 2px; }
+
+          #nf-vacances .vac-switch{ position: relative; width: 44px; height: 26px; flex-shrink: 0; }
+          #nf-vacances .vac-switch input{ opacity: 0; width: 0; height: 0; }
+          #nf-vacances .vac-slider-switch{
+            position: absolute; cursor: pointer; inset: 0;
+            background: var(--grey-line);
+            border-radius: 100px;
+            transition: 0.2s;
+          }
+          #nf-vacances .vac-slider-switch:before{
+            content: "";
+            position: absolute;
+            height: 20px; width: 20px;
+            left: 3px; top: 3px;
+            background: var(--white);
+            border-radius: 50%;
+            transition: 0.2s;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.2);
+          }
+          #nf-vacances .vac-switch input:checked + .vac-slider-switch{ background: var(--mauve); }
+          #nf-vacances .vac-switch input:checked + .vac-slider-switch:before{ transform: translateX(18px); }
+
+          #nf-vacances .vac-result{
+            margin-top: 32px;
+            padding-top: 28px;
+            border-top: 1.5px dashed var(--grey-line);
+            text-align: center;
+          }
+          #nf-vacances .vac-result-label{
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: #6B7090;
+            margin-bottom: 6px;
+          }
+          #nf-vacances .vac-result-number{
+            font-family: 'Fraunces', serif;
+            font-weight: 700;
+            font-size: 44px;
+            color: var(--mauve-dark);
+            letter-spacing: -0.01em;
+          }
+          #nf-vacances .vac-result-number sup{ font-size: 18px; font-weight: 600; margin-left: 4px; }
+
+          #nf-vacances .vac-breakdown{
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 10px;
+            font-size: 13px;
+            color: #6B7090;
+          }
+          #nf-vacances .vac-breakdown b{ color: var(--plum); font-weight: 700; }
+
+          #nf-vacances .vac-savings-box{
+            margin-top: 22px;
+            background: rgba(107,143,113,0.09);
+            border: 1.5px solid rgba(107,143,113,0.25);
+            border-radius: 14px;
+            padding: 16px 18px;
+            text-align: left;
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+          }
+          #nf-vacances .vac-savings-box .vac-icon{ font-size: 20px; line-height: 1; }
+          #nf-vacances .vac-savings-box .vac-text{ font-size: 13.5px; line-height: 1.5; color: var(--plum); }
+          #nf-vacances .vac-savings-box .vac-text b{ color: var(--sage); font-family: 'Fraunces', serif; font-size: 15px; }
+
+          #nf-vacances .vac-disclaimer{ margin-top: 20px; font-size: 11.5px; color: #A79AA0; text-align: center; line-height: 1.5; }
+
+          #nf-vacances .vac-footer-link{ margin-top: 18px; text-align: center; }
+          #nf-vacances .vac-footer-link a{
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--mauve);
+            text-decoration: none;
+            border-bottom: 1.5px solid rgba(74, 95, 201,0.3);
+            padding-bottom: 1px;
+          }
+
+          @media (max-width: 420px){
+            #nf-vacances .vac-card{ padding: 26px 20px 24px; }
+            #nf-vacances h1.vac-title{ font-size: 23px; }
+            #nf-vacances .vac-result-number{ font-size: 36px; }
+            #nf-vacances .vac-breakdown{ gap: 14px; flex-wrap: wrap; }
+          }
+        </style>
+    </head>
+    <body data-mobile-nav-style="classic">
+        <div class="box-layout">
+
+            <header>
+                <nav class="navbar navbar-expand-lg bg-white header-light disable-fixed">
+                    <div class="container-fluid">
+                        <div class="col-auto col-xxl-3 col-lg-2 me-lg-0 me-auto">
+                            <div class="header-icon">
+                                <div class="header-push-button icon">
+                                    <div class="push-button"><span></span><span></span><span></span><span></span></div>
+                                </div>
+                            </div>
+                            <a class="navbar-brand d-flex align-items-center" href="/en/">
+                                <img src="/images/favicon.png" alt="Neybras Family" width="40" height="40" style="border-radius:6px;">
+                                <span class="d-inline-block ms-15px lh-14">
+                                    <span class="d-block ls-1px" style="font-family:'Fraunces',serif;font-weight:600;font-size:19px;color:#4A5FC9;">Neybras Family</span>
+                                    <span class="d-block fs-11 text-uppercase opacity-6" style="letter-spacing:2px;">Magazine</span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="col-auto menu-order position-static ms-lg-auto">
+                            <button class="navbar-toggler float-start" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+                                <span class="navbar-toggler-line"></span><span class="navbar-toggler-line"></span><span class="navbar-toggler-line"></span><span class="navbar-toggler-line"></span>
+                            </button>
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav">
+                                    <li class="nav-item"><a href="/en/" class="nav-link">Home</a></li>
+                                    <li class="nav-item"><a href="categorie-finance" class="nav-link">Finance</a></li>
+<li class="nav-item"><a href="categorie-education" class="nav-link">Education</a></li>
+<li class="nav-item"><a href="categorie-droit" class="nav-link">Law</a></li>
+<li class="nav-item"><a href="categorie-sante-bien-etre" class="nav-link">Health &amp; Wellbeing</a></li>
+<li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle &amp; Family</a></li>
+<li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Travel &amp; Discovery</a></li>
+<li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
+                                    <li class="nav-item"><a href="a-propos" class="nav-link">About</a></li><li class="nav-item nf-lang" data-nf-lang="1"><a href="/calculateur-vacances-famille" class="nf-lang-link" lang="fr" hreflang="fr" aria-label="Lire cette page en français">FR</a><span class="nf-lang-sep" aria-hidden="true">|</span><span class="nf-lang-cur" aria-current="true">EN</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+                <div class="push-menu push-menu-style-2 ps-50px pe-50px pt-4 pb-4 bg-white">
+                    <span class="close-menu text-dark-gray text-dark-gray-hover"><i class="fa-solid fa-xmark fs-20"></i></span>
+                    <div class="d-flex flex-column align-items-center justify-content-center h-100">
+                        <div class="hamburger-menu menu-list-wrapper w-90 lg-w-100 lg-no-margin" data-scroll-options="{ &quot;theme&quot;: &quot;light&quot; }">
+                            <ul class="text-dark-gray menu-item-list alt-font fw-700 ls-minus-1px">
+                                <li class="nav-item"><a href="/en/" class="nav-link">Home</a></li>
+                                <li class="nav-item"><a href="categorie-finance" class="nav-link">Finance</a></li>
+<li class="nav-item"><a href="categorie-education" class="nav-link">Education</a></li>
+<li class="nav-item"><a href="categorie-droit" class="nav-link">Law</a></li>
+<li class="nav-item"><a href="categorie-sante-bien-etre" class="nav-link">Health &amp; Wellbeing</a></li>
+<li class="nav-item"><a href="categorie-lifestyle-famille" class="nav-link">Lifestyle &amp; Family</a></li>
+<li class="nav-item"><a href="categorie-voyage-decouverte" class="nav-link">Travel &amp; Discovery</a></li>
+<li class="nav-item"><a href="categorie-tech" class="nav-link">Tech</a></li>
+                                <li class="nav-item"><a href="a-propos" class="nav-link">About</a></li><li class="nav-item nf-lang" data-nf-lang="1"><a href="/calculateur-vacances-famille" class="nf-lang-link" lang="fr" hreflang="fr" aria-label="Lire cette page en français">FR</a><span class="nf-lang-sep" aria-hidden="true">|</span><span class="nf-lang-cur" aria-current="true">EN</span></li>
+                            </ul>
+                        </div>
+                        <div class="text-center elements-social social-icon-style-04">
+                            <ul class="medium-icon dark">
+                                <li class="mx-0"><a class="facebook" href="https://web.facebook.com/profile.php?id=61580744324089" target="_blank" rel="noopener"><i class="fa-brands fa-facebook-f"></i><span></span></a></li>
+                                <li class="mx-0"><a class="instagram" href="https://instagram.com/neybrasfamily" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i><span></span></a></li>
+                                <li class="mx-0"><a class="linkedin" href="https://linkedin.com/company/neybrasfamily/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i><span></span></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <section class="top-space-margin pt-0">
+                <div id="nf-vacances">
+                  <div class="vac-card">
+                    <div class="vac-eyebrow">🧳 Simulator · Neybras Family</div>
+                    <h1 class="vac-title">How much does your family holiday really cost?</h1>
+                    <p class="vac-sub">Adjust to your situation. The total updates live — and at the end, we tell you how much to save each month so you don't feel it.</p>
+
+                    <div class="vac-group">
+                      <div class="vac-group-label">Destination</div>
+                      <div class="vac-seg" id="vac-destSeg">
+                        <button data-key="plage" class="vac-active">Beach<br>Morocco</button>
+                        <button data-key="montagne">Mountain<br>Morocco</button>
+                        <button data-key="europe">City<br>Europe</button>
+                        <button data-key="lointain">Long<br>haul</button>
+                      </div>
+                    </div>
+
+                    <div class="vac-group">
+                      <div class="vac-group-label">Number of children <span class="vac-value" id="vac-kidsVal">2</span></div>
+                      <input type="range" id="vac-kids" min="0" max="4" step="1" value="2">
+                    </div>
+
+                    <div class="vac-group">
+                      <div class="vac-group-label">Length of stay <span class="vac-value" id="vac-nightsVal">7 nights</span></div>
+                      <input type="range" id="vac-nights" min="3" max="14" step="1" value="7">
+                    </div>
+
+                    <div class="vac-group">
+                      <div class="vac-group-label">Type of accommodation</div>
+                      <div class="vac-seg vac-seg-3" id="vac-hebSeg">
+                        <button data-key="eco">Budget</button>
+                        <button data-key="confort" class="vac-active">Comfort</button>
+                        <button data-key="haut">Luxury</button>
+                      </div>
+                    </div>
+
+                    <div class="vac-group">
+                      <div class="vac-toggle-row">
+                        <div>
+                          <div class="vac-label">Children's activities included</div>
+                          <div class="vac-hint">Water park, excursions, kids' clubs</div>
+                        </div>
+                        <label class="vac-switch">
+                          <input type="checkbox" id="vac-activities">
+                          <span class="vac-slider-switch"></span>
+                        </label>
+                      </div>
+                    </div>
+
+                    <div class="vac-result">
+                      <div class="vac-result-label">Estimated total budget</div>
+                      <div class="vac-result-number"><span id="vac-total">0</span><sup>MAD</sup></div>
+                      <div class="vac-breakdown">
+                        <div><b id="vac-perNight">0</b> MAD / night</div>
+                        <div><b id="vac-perPerson">0</b> MAD / person</div>
+                      </div>
+
+                      <div class="vac-savings-box">
+                        <div class="vac-icon">🏦</div>
+                        <div class="vac-text">Spread over <b id="vac-months">6 months</b>, that is <b id="vac-perMonth">0 MAD</b> to set aside each month so you can go without a second thought.</div>
+                      </div>
+                    </div>
+
+                    <p class="vac-disclaimer">Indicative estimate based on orders of magnitude from the Moroccan market (accommodation, meals, local transport, activities). Excluding international flights for distant destinations in some cases. To be adjusted to your exact destination.</p>
+
+                    <div class="vac-footer-link"><a href="categorie-finance">More Finance tools on Neybras Family →</a></div>
+                  </div>
+                </div>
+            </section>
+
+            <footer class="nf-ft">
+              <div class="container">
+                <div class="nf-ft-main">
+                  <div class="nf-ft-brand">
+                    <a href="/en/" class="nf-ft-logo">
+                      <img src="/images/favicon.png" alt="Neybras Family" width="36" height="36" style="border-radius:6px;">
+                      <span class="nf-ft-name">Neybras Family</span>
+                    </a>
+                    <p class="nf-ft-tagline">Money, education, law and family life in Morocco — without the noise.</p>
+                    <div class="nf-ft-social">
+                      <a href="https://web.facebook.com/profile.php?id=61580744324089" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                      <a href="https://instagram.com/neybrasfamily" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                      <a href="https://linkedin.com/company/neybrasfamily/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                  </div>
+                  <div class="nf-ft-col">
+                    <h5>Categories</h5>
+                    <ul>
+          <li><a href="categorie-finance" class="nf-ft-link">Finance</a></li>
+          <li><a href="categorie-education" class="nf-ft-link">Education</a></li>
+          <li><a href="categorie-droit" class="nf-ft-link">Law</a></li>
+          <li><a href="categorie-sante-bien-etre" class="nf-ft-link">Health &amp; Wellbeing</a></li>
+          <li><a href="categorie-lifestyle-famille" class="nf-ft-link">Lifestyle &amp; Family</a></li>
+          <li><a href="categorie-voyage-decouverte" class="nf-ft-link">Travel &amp; Discovery</a></li>
+          <li><a href="categorie-tech" class="nf-ft-link">Tech</a></li>
+                    </ul>
+                  </div>
+                  <div class="nf-ft-col">
+                    <h5>Free tools</h5>
+                    <ul>
+          <li><a href="calculateur-vacances-famille" class="nf-ft-link">Holiday cost calculator</a></li>
+          <li><a href="jeu-memory-darija" class="nf-ft-link">Darija Memory game</a></li>
+          <li><a href="quiz-routine-skincare-ado" class="nf-ft-link">Skincare routine quiz</a></li>
+                    </ul>
+                  </div>
+                  <div class="nf-ft-col">
+                    <h5>Neybras Media Group</h5>
+                    <ul>
+          <li><a href="a-propos" class="nf-ft-link">About</a></li>
+          <li><a href="https://neybras-magazine.com/" target="_blank" rel="noopener" class="nf-ft-link">Neybras Magazine</a></li>
+          <li><a href="https://neybras.com/" target="_blank" rel="noopener" class="nf-ft-link">Neybras Conseil</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="nf-ft-bottom"><span>© 2026 Neybras Publishing SARLAU · All rights reserved</span> <a href="mentions-legales" class="nf-ft-link">Legal notice</a></div>
+              </div>
+            </footer>
+        </div>
+        <div class="scroll-progress d-none d-xxl-block"><a href="#" class="scroll-top" aria-label="scroll"><span class="scroll-text">Scroll</span><span class="scroll-line"><span class="scroll-point"></span></span></a></div>
+        <script type="text/javascript" src="/js/jquery.js"></script>
+        <script type="text/javascript" src="/js/vendors.min.js"></script>
+        <script type="text/javascript" src="/js/main.js"></script>
+        <script>
+        (function(){
+          const state = { dest: 'plage', kids: 2, nights: 7, heb: 'confort', activities: false };
+
+          // Coût de base par nuit pour 2 adultes, par destination (MAD)
+          const destData = {
+            plage:    { base: 900,  childNight: 180, fixed: 0 },
+            montagne: { base: 700,  childNight: 150, fixed: 0 },
+            europe:   { base: 1800, childNight: 300, fixed: 4000 },
+            lointain: { base: 2500, childNight: 450, fixed: 12000 }
+          };
+
+          const hebMultiplier = { eco: 0.7, confort: 1.0, haut: 1.8 };
+
+          function setupSeg(id, key){
+            document.querySelectorAll('#' + id + ' button').forEach(btn=>{
+              btn.addEventListener('click', ()=>{
+                document.querySelectorAll('#' + id + ' button').forEach(b=>b.classList.remove('vac-active'));
+                btn.classList.add('vac-active');
+                state[key] = btn.dataset.key;
+                update();
+              });
+            });
+          }
+          setupSeg('vac-destSeg','dest');
+          setupSeg('vac-hebSeg','heb');
+
+          const kidsSlider = document.getElementById('vac-kids');
+          const nightsSlider = document.getElementById('vac-nights');
+          const activitiesToggle = document.getElementById('vac-activities');
+
+          kidsSlider.addEventListener('input', e=>{
+            state.kids = parseInt(e.target.value);
+            document.getElementById('vac-kidsVal').textContent = state.kids;
+            update();
+          });
+          nightsSlider.addEventListener('input', e=>{
+            state.nights = parseInt(e.target.value);
+            document.getElementById('vac-nightsVal').textContent = state.nights + (state.nights>1?' nights':' night');
+            update();
+          });
+          activitiesToggle.addEventListener('change', e=>{
+            state.activities = e.target.checked;
+            update();
+          });
+
+          function animateNumber(el, to){
+            const from = parseInt(el.textContent.replace(/[\s,]/g,'')) || 0;
+            const duration = 350;
+            const start = performance.now();
+            function frame(now){
+              const p = Math.min(1, (now-start)/duration);
+              const eased = 1 - Math.pow(1-p, 3);
+              const val = Math.round(from + (to-from)*eased);
+              el.textContent = val.toLocaleString('en-GB');
+              if(p<1) requestAnimationFrame(frame);
+            }
+            requestAnimationFrame(frame);
+          }
+
+          function update(){
+            const d = destData[state.dest];
+            const mult = hebMultiplier[state.heb];
+
+            let nightly = d.base * mult;
+            nightly += state.kids * d.childNight * mult;
+            if(state.activities){
+              nightly += state.kids * 150;
+            }
+
+            let total = Math.round(nightly * state.nights + d.fixed);
+            const people = 2 + state.kids;
+            const perNight = Math.round(total / state.nights);
+            const perPerson = Math.round(total / people);
+
+            animateNumber(document.getElementById('vac-total'), total);
+            animateNumber(document.getElementById('vac-perNight'), perNight);
+            animateNumber(document.getElementById('vac-perPerson'), perPerson);
+
+            // horizon d'épargne suggéré, proportionnel au montant total
+            let months = total < 8000 ? 3 : total < 18000 ? 6 : total < 35000 ? 9 : 12;
+            document.getElementById('vac-months').textContent = months + ' months';
+            const perMonth = Math.round(total / months);
+            document.getElementById('vac-perMonth').textContent = perMonth.toLocaleString('en-GB') + ' MAD';
+          }
+
+          update();
+        })();
+        </script>
+    
+
+</body></html>

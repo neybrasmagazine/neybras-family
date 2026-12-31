@@ -1,0 +1,130 @@
+925	Grow a small herb and vegetable garden (mint, parsley, coriander, tomatoes) on the balcony
+926	Buy cereals and pulses in bulk at the wholesale market
+927	Involve children in cooking to educate their taste
+928	<a1>Children's health calendar in Morocco</a1>
+929	Public or private university in Morocco? Fees range from 3,000 to 80,000 MAD a year. CSP+ families (higher socio-professional categories) weigh teaching quality, international accreditation and employability. Comparison of the leading fields: engineering, business, medicine, architecture.
+930	Choosing after the Bac (baccalaureate) in Morocco: public or private university 2026 — Neybras Family Magazine
+932	By <span class="text-dark-gray fw-500">Neybras Family Editorial Team</span> · <a1>Education</a1> · 3 min read
+933	The right post-baccalaureate choice is not the one that costs the most, nor the one that seems the most accessible. It is the one that maximises the student's real chances of success given their psychological and academic profile. For Moroccan families, this crossroads is often experienced as an urgent decision, made under social pressure, without enough analysis of the options available.
+934	Public university: the national foundation
+935	The public university system remains the pillar of higher education in Morocco. Its strengths are real: almost total free access, state diplomas recognised for all public competitive exams, and a social mix that prepares students for the reality of the Moroccan working world.
+936	Its limits are just as real. The massification of lecture halls — some faculties take in cohorts of several thousand students — makes individual supervision almost impossible. Autonomy is an indispensable skill for succeeding there: a student who waits to be guided risks getting lost from the very first year.
+937	What the public system demands of the student
+938	The Moroccan public university rewards disciplined profiles, able to teach themselves, build their own networks and make up through internships and association activities for what the curriculum does not offer. Success is possible there — and often brilliant — but it requires a maturity that not every baccalaureate graduate has yet developed.
+939	Private university: supervision as added value
+940	The Moroccan private sector has been profoundly transformed over the last fifteen years. Institutions such as UIR, ESCA, UM6P or ISGA now offer structured programmes, international partnerships and dedicated career-entry services. Personalised supervision, with small cohorts, is the main selling point — and often a reality.
+941	The counterpart is financial: tuition fees range from 30,000 to 100,000 MAD a year depending on the institution and the programme. Over five years, the investment can reach 300,000 to 500,000 MAD, which justifies a rigorous analysis of the expected return on investment.
+942	The accreditation trap
+943	Not all private institutions are equal. There is a crucial distinction between the accreditation of a programme and the State's recognition of the institution. Only official recognition allows equivalence with public diplomas for civil-service competitive exams. Before any enrolment, checking the institution's exact status with the Ministry of Higher Education is essential.
+944	“The real criterion is not the type of university, but the student's ability to make their environment their own.” — Educational vision
+945	How to decide: an equation with three variables
+946	The choice between public and private depends on three factors combined: the student's profile, the intended career plan, and the family's financial capacity.
+947	A very disciplined student with a clear career plan aimed at public competitive exams or the grandes écoles d'ingénieurs (elite engineering schools) can excel in the public system. A profile that needs a structuring framework, aims for quick entry into the private sector or is looking for an international double degree will find a better-suited environment in the private sector.
+948	Classic mistakes to avoid
+949	Choosing a field solely for social prestige or because of family pressure
+950	Following the circle of friends without having defined your own plan
+951	Enrolling in a private institution without checking its accreditation
+952	Underestimating the importance of internships from the first year, whatever the sector
+953	The lever that makes the difference
+954	Planning the career project from the first year is the most discriminating factor between successful paths and paths that are merely endured. Whether public or private, it is the coherence of the path — internships, associations, additional certifications — that will appeal to recruiters, far more than the name of the institution.
+955	Do digital tools improve school success? Meta-analyses show gains with adaptive software, but risks of distraction and cognitive overload. Analysis of education-science research, effective apps and selection criteria.
+956	Digital tools and school success: 2026 scientific studies — Neybras Family Magazine
+959	Can digital tools improve Moroccan children's school results? International research and the first national data offer a nuanced answer: yes, provided use is targeted, supervised and complementary to in-person teaching. Digital technology is not a magic wand, but a learning amplifier.
+960	What the studies show
+961	International meta-analyses on the impact of educational technology converge on several findings. Computer-assisted learning produces a moderate positive effect on school results, equivalent to about 4 months of additional progress per year. This effect is greatest when the tool is used alongside classroom teaching, and not as a substitute.
+962	Studies by the Education Endowment Foundation (EEF) and the OECD show that the impact is particularly strong in three areas: mathematics (thanks to adaptive exercises), foreign languages (through interactive language immersion) and science (through simulations and virtual labs). On the other hand, the impact is weak or negative when digital use is reduced to passive use (non-interactive videos, reading on screen with no associated activity).
+963	The most effective assisted-revision methods
+964	Spaced repetition (Anki)
+965	Digital flashcards with a spaced-repetition algorithm are among the most effective learning methods according to cognitive research. The free Anki app lets you create personalised decks and automatically optimises the revision schedule.
+966	Adaptive learning
+967	Platforms that adjust the difficulty level in real time (Khan Academy, Kezakoo) let the pupil work in their zone of proximal development — neither too easy nor too hard — thus optimising retention and motivation.
+968	AI summaries (ChatGPT, Claude)
+969	AI chatbots can help rephrase complex concepts, generate revision quizzes and explain notions from different angles. Effective as an exploration tool, but with a risk of passivity if the pupil merely consumes the answers without any thinking of their own.
+970	“Technology does not replace curiosity. It amplifies it in those who have it, and risks dulling it in those who lose it.” — Educational reflection
+971	The role of parents in digital learning
+972	The research is categorical: parental involvement is the decisive factor in how effective educational digital tools are. A child left alone in front of a learning screen benefits significantly less than a child accompanied, even occasionally, by a parent who takes an interest in the content, asks questions and celebrates progress.
+973	In practice, parents do not need to master the subject. It is enough to sit down for 10 minutes with the child, ask what they have learned, watch their scores improve and encourage them. This involvement turns the digital tool from a mere screen into a shared learning experience.
+974	The optimal digital routine for a pupil
+975	20 minutes of adaptive practice (Khan Academy or Kezakoo) on weaker subjects
+976	10 minutes of flashcard revision (Anki) on topics covered in class
+977	15 minutes maximum of AI help (ChatGPT, Claude) to rephrase unclear concepts
+978	No screens for the 2 hours before bedtime
+979	A weekly parent-child check-in on progress and difficulties
+980	Maintenance (nafaqa) covers food, housing, education and health for children. Average amounts: 800 to 3,000 MAD per child depending on income in 2026. Calculation criteria, review procedures, remedies in case of non-payment and the family solidarity fund.
+981	Maintenance in Morocco: calculating nafaqa &amp; legal remedies 2026 — Neybras Family Magazine
+982	Maintenance (nafaqa) is one of the fundamental obligations of Moroccan family law. It covers the essential needs of children and, in some cases, of the wife. Non-payment is a criminal offence. Yet enforcing maintenance judgments remains one of the major challenges of the Moroccan judicial system.
+983	The legal framework of nafaqa (articles 187–205)
+984	The Moudawana (Morocco's Family Code) distinguishes three categories of maintenance: nafaqa owed to children by the father, nafaqa owed to the wife during the marriage and during the waiting period (idda), and nafaqa owed to parents by their children in case of need. Each category follows specific rules as to its extent, duration and conditions for ending.
+985	Children's nafaqa includes food, clothing, medical care, housing and education. It is owed by the father regardless of who has custody: even if the mother exercises hadana (custody), it is the father who bears the financial burden of maintaining the children.
+986	How is the amount set?
+987	The amount of maintenance is set by the court taking into account several legal criteria. The judge does not have a fixed scale but an assessment grid that lets them adapt the amount to each family situation.
+988	The criteria taken into account are the debtor's income (salary, property income, business activity), their expenses (rent, debt, other maintenance obligations), the child's needs (age, state of health, level of schooling), the family's previous standard of living and the cost of living according to geographical location.
+989	In practice, Moroccan courts set maintenance of 500 to 3,000 MAD per child per month for modest to middle incomes, and up to 5,000 to 10,000 MAD for high incomes. The housing allowance is added to these amounts.
+990	“Maintenance is not a favour from the father, it is a right of the child enshrined in law and guaranteed by criminal penalty.” — Principle of nafaqa law
+991	Enforcement and remedies in case of non-payment
+992	Non-payment of maintenance constitutes the offence of family abandonment, provided for by article 480 of the Moroccan Penal Code. It is punishable by imprisonment of one month to one year and a fine of 200 to 2,000 MAD. Prosecution can be started from the first month of non-payment if bad faith is established.
+993	The recovery procedure
+994	Wage garnishment allows the amount due to be deducted directly from the debtor's employer. Garnishment of a bank account offers an alternative when the debtor is self-employed. In cases of evasion of obligations, a criminal complaint for family abandonment is an effective lever of pressure.
+995	The Family Solidarity Fund
+996	Created by law no. 41-10, the Family Solidarity Fund allows destitute women and children to receive advances on unpaid maintenance. The Fund temporarily takes the place of the defaulting debtor and then turns against them to recover the sums advanced. Access is conditional on proof of need and possession of an enforceable judgment.
+997	Reviewing maintenance (article 196)
+998	The amount of maintenance is not fixed for ever. Either party may request a review in the event of a significant change in circumstances: an increase or decrease in the debtor's income, a change in the child's needs, or a change in the cost of living. The request is brought before the family court that gave the initial judgment.
+999	Key points to remember
+1000	Children's nafaqa is owed by the father until the age of majority (18) or the end of studies (25 for girls)
+1001	Non-payment is a criminal offence punishable by imprisonment
+1002	The Family Solidarity Fund can advance unpaid maintenance
+1003	Maintenance can be revised upwards or downwards depending on changing circumstances
+1004	Wage garnishment is the most effective means of recovery
+1005	The photo too many — Neybras Family Magazine
+1006	By <span class="text-dark-gray fw-500">Neybras Family Editorial Team</span> · <a1>Lifestyle &amp; Family</a1> · 1 min read
+1007	<em>Family and technology. Protecting your children's image and data.</em>
+1008	<strong>The photo is sweet today. Will your child like it at fifteen?</strong>
+1009	A first day of school, a show, a medal. We share out of pride. But an image circulates, is copied and stays. Add a uniform, a school name and a time, and you unwittingly sketch a child's habits.
+1010	Before posting, crop, remove the location and limit the audience. Also ask the child for their opinion, as soon as they can give it.
+1011	The school and the club play their part. When they ask for permission, ask where the image will appear, for what use and for how long. You can refuse.
+1012	Law 09-08 protects personal data. It notably allows you to access this data, have it corrected and object to its processing on legitimate grounds. Start with a written request to the person responsible. If you do not get a satisfactory answer, you can contact the <a1>CNDP</a1> (the national data-protection commission) at <a2>plainte@cndp.ma</a2>.
+1013	The most beautiful memory does not always need an audience.
+1014	Moroccan women's labour-force participation is stagnating at 20%, one of the lowest in the world. Some solutions already exist in the law.
+1015	For a family of 4 in Casablanca, monthly costs reach 5,000 to 8,000 MAD. 10 optimisation levers: switching electricity supplier, cutting water consumption, optimising grocery shopping, renegotiating Internet subscriptions.
+1016	Cutting household costs in Morocco: 10 everyday money-saving tips — Neybras Family Magazine
+1017	&nbsp;Water, electricity, gas, Internet, phone, insurance, building management fees (syndic): the fixed costs of a Moroccan household represent 25 to 35% of monthly income. Yet most families have never renegotiated a single one of these contracts or optimised their consumption. Here are 10 concrete, quantified levers that can be applied immediately.
+1018	The 10 savings levers
+1019	1 — Switch fully to LED lighting
+1020	Replacing all the bulbs in the home with LEDs divides lighting consumption by 5. The initial investment (300–500 MAD) pays for itself in 2 months. Saving: 200–400 MAD/month.
+1021	2 — Optimise water consumption
+1022	Fitting aerators on taps (20 MAD each) cuts flow by 50% with no loss of comfort. Repairing a leaking toilet cistern can save 15 m³ of water a month. Saving: 150–300 MAD/month.
+1023	3 — Renegotiate telecom plans
+1024	Moroccan operators (Maroc Telecom, Orange, inwi) revise their offers every quarter. A call to customer service is often enough to obtain a 20 to 30% discount. Saving: 200–500 MAD/month.
+1025	4 — Set the water heater to 55°C
+1026	Most water heaters are set to 70–80°C by default. Lowering to 55°C cuts electricity consumption by 15 to 20%. Saving: 100–200 MAD/month.
+1027	5 — Compare and renegotiate insurance
+1028	Premium gaps between Moroccan insurers reach 30 to 40% for identical cover. Using a comparison tool or consulting an independent broker can produce the most significant saving. Saving: 300–600 MAD/month.
+1029	6 — Smart air conditioning
+1030	Set the thermostat to 25°C, close the shutters during the hot hours, maintain the filters every 2 months. Ceiling fans use 10 times less than an air conditioner. Saving: 150–350 MAD/month.
+1031	7 — Eliminate phantom consumption
+1032	Devices on standby consume constantly. A power strip with a switch (50 MAD) lets you cut the power in a single gesture in the evening. Saving: 100–200 MAD/month.
+1033	8 — Share streaming subscriptions
+1034	Use family plans (shared Netflix Premium, Spotify Family) and eliminate under-used subscriptions. Saving: 100–250 MAD/month.
+1035	9 — Cook with gas rather than electricity
+1036	Cooking with butane gas remains 3 to 4 times cheaper than electric cooking in Morocco. Saving: 100–200 MAD/month.
+1037	10 — Read your bills line by line
+1038	Billing errors are more frequent than you might think. Checking every water, electricity and telecom bill for 3 months can reveal anomalies that can be refunded retroactively.
+1039	“The money saved on fixed costs is the easiest to earn: it requires neither promotion nor overtime, just a little attention.” — Principle of budget optimisation
+1040	The 4-week action plan
+1041	Week 1: Audit all bills from the last 3 months, identify anomalies
+1042	Week 2: Replace bulbs, fit aerators and switched power strips
+1043	Week 3: Call the telecom operators and compare insurance
+1044	Week 4: Adjust the water heater and air conditioning, cancel unnecessary subscriptions
+1045	Result: 1,500 to 2,500 MAD/month in savings = 18,000 to 30,000 MAD/year
+1046	Schools in Morocco are responsible for pupils' safety during school time. This civil liability covers accidents on school premises, educational trips and school transport. Legal framework, insurance and available remedies.
+1047	Private-school liability in Morocco: accidents &amp; legal obligations — Neybras Family Magazine
+1048	Private-school liability in Morocco: accidents &amp; legal obligations
+1049	Private-school liability in Morocco: accidents &amp; legal obligations
+1050	When a pupil is the victim of an accident or violence on school premises, the question of the school's liability arises acutely. Moroccan law sets up a specific liability regime that falls on teachers, head teachers and the schools themselves, with important nuances depending on whether the school is public or private.
+1051	The legal basis: liability for the acts of others (articles 85 bis and 85 ter DOC)
+1052	The Dahir forming the Code of Obligations and Contracts (DOC) is the main legal basis. Article 85 bis establishes a presumption of liability against teachers for damage caused by their pupils or suffered by them while they are under their supervision.
+1053	This liability is liability as of right: the teacher is presumed at fault and can only be released by proving that they could not have prevented the harmful event. This presumption reflects the duty of supervision that falls on the educator for as long as the child is entrusted to them.
+1054	Public school vs. private school
+1055	Public sector — the State steps in
+1056	For public schools, the State takes the teacher's place in bearing liability (article 85 ter DOC). The victim must bring the action against the State before the administrative court. The State then has a right of recourse against the teacher at fault.
+1057	Private sector — the school's liability

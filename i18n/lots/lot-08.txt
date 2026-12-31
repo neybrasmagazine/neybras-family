@@ -1,0 +1,120 @@
+796	The will (wasiyya) and its limits (articles 277–320)
+797	Under Moroccan law, a will is limited to one third of the net estate. This fraction — the disposable third — may be freely left to any person or institution, provided the beneficiary is not a legal heir. A bequest in favour of an heir is valid only if the other heirs consent to it after the death.
+798	A will may be authentic (drawn up before two adouls, the traditional notaries) or holographic (written in the testator's own hand). In both cases, it takes effect only on the testator's death and remains revocable during their lifetime.
+799	Grounds for exclusion from inheritance
+800	Intentional killing of the deceased (de cujus) by the heir
+801	Difference of religion between the deceased and the heir
+802	No legally established filiation
+803	Child born outside marriage (unless acknowledged by the father)
+804	Express renunciation of the inheritance
+805	“Inheritance in Morocco is not only a question of law, it is a matter of family cohesion that demands foresight and transparency.” — Moroccan notarial practice
+806	Lifetime gifts (hiba)
+807	A lifetime gift (donation entre vifs) is a major tool for inheritance planning. Unlike a will, a gift is not limited to one third of the estate and may benefit an heir. It makes it possible to organise the division of the estate during one's lifetime, to reduce the estate and to prevent conflicts between heirs.
+808	A gift is irrevocable once accepted, except for the exceptions provided by law (ingratitude of the recipient, the birth of children). It is subject to registration duties and must be drawn up by notarial deed for real estate.
+809	The trap of joint ownership
+810	Joint ownership of an estate (indivision) is the leading property dispute in Morocco. When several heirs find themselves co-owners of a property without a management agreement, deadlock is almost inevitable: it is impossible to sell, rent or renovate without unanimity. Exiting joint ownership through the courts (licitation, a judicial sale) is long, costly and often destroys value.
+811	To avoid this trap, several strategies are open to families: setting up an SCI (société civile immobilière, a property holding company) to hold family property, gradual gifts during one's lifetime, or concluding a joint-ownership agreement setting the rules for management and exit.
+812	AI at the homework table — Neybras Family Magazine
+813	<em>Education and technology. Four rules so that artificial intelligence helps children learn.</em>
+814	<strong>A good tutor does not hold the pen in place of the pupil.</strong>
+815	It is 7 p.m. The exercise is stubborn, and the phone offers an answer in a few seconds. The temptation is great. Banning rarely settles the question. It is better to agree, together, on a way of doing things.
+816	The pupil tries alone first. They then ask for an explanation, not a copy to write out. Then they put it in their own words. Finally, they check the essentials in their lesson or textbook, because an assistant can be wrong with great confidence.
+817	How the request is worded changes everything. A middle-schooler can write: “Ask me five questions one by one, then explain my mistakes.” A high-schooler can ask: “Don't give the answer, just point out where my reasoning goes astray.” For an essay, the tool helps test an outline. The writing remains the pupil's own.
+818	Before installing an app, read its minimum age and its privacy rules with your child. And remind them not to enter personal information in it.
+819	The best test fits in one sentence, at the dinner table: “Can you explain to me how you found it?”
+821	At the end of January, read your payslip differently — Neybras Family Magazine
+822	<em>Salaries. What the 2027 Finance Act changes in income tax for families.</em>
+823	<strong>The good news will make no noise. It will fit on a single line of your payslip.</strong>
+824	The 2027 Finance Act reduces income tax from January. The exempt portion rises from 40,000 to 60,000 DH of net taxable income per year. Professional expenses of employees under the general regime are deducted at 45%, up to a limit of 35,000 DH. Each dependant gives right to a reduction of 700 DH per year, capped at 4,200 DH.
+825	Take a family with three dependants and 96,000 DH of net taxable income per year. At the same taxable income, its tax falls from 9,000 to 3,100 DH. The gain is close to 492 DH a month. This calculation is an illustration. It does not take into account the new effect of professional expenses, and your situation may differ.
+826	Minimum wages also moved in 2026. The SMIG (the statutory minimum wage) reaches 3,422.72 DH gross per month, or about 3,190 DH net. The agricultural minimum wage is 2,533.44 DH gross for 26 days.
+827	When your pay arrives, compare December and January, line by line. A difference surprises you? Ask the payroll department, payslip in hand.
+828	<em>General information, not a substitute for tax advice.</em>
+829	AI in Morocco is advancing: banking, telecoms, logistics, public administration. A national strategy aims to make Morocco an African AI hub by 2030. Investments in data centres, university AI labs and deeptech start-ups. Training and career prospects.
+830	Artificial intelligence in Morocco 2026: where things stand &amp; strategies — Neybras Family Magazine
+831	Morocco has positioned itself as an emerging player in artificial intelligence in Africa, driven by a national digital-transformation strategy, a growing university talent pool and an increasingly structured entrepreneurial ecosystem. But between strategic ambitions and realities on the ground, the road remains long.
+832	An ecosystem under rapid construction
+833	Several universities — UM6P first, followed by ENSIAS, EMI and INPT — have launched research programmes dedicated to machine learning, natural language processing and computer vision. UM6P's research centre in Benguerir attracts international researchers and forms partnerships with world-class institutions.
+834	On the business side, Moroccan start-ups such as Deepecho (AI medical imaging), Atlan Space (autonomous drones) or DataPathology (assisted pathology) have gained visibility on the international stage.
+835	The national strategy: Maroc Digital 2030
+836	The Maroc Digital 2030 strategy treats AI as a structuring axis of economic transformation. It aims to position the Kingdom as a regional hub for technological innovation, relying on three levers: training qualified human capital, digitalising public administration and supporting technology entrepreneurship.
+837	Health
+838	AI-assisted medical imaging, telemedicine in rural areas, epidemiological prediction. The university hospital (CHU) of Casablanca and the oncology centre of Rabat are testing deep-learning diagnostic tools.
+839	Agriculture
+840	Optimising irrigation with IoT sensors and predictive models, early detection of crop diseases through satellite imaging, yield forecasting for Génération Green (the national agricultural strategy).
+841	Automated credit scoring, real-time fraud detection, banking chatbots. Moroccan banks are investing heavily in conversational AI and predictive risk analysis.
+842	Industry
+843	Predictive maintenance in the automotive and aerospace sectors, quality control through machine vision, logistics optimisation in the free zones of Tangier and Kenitra.
+844	The challenge of talent and brain drain
+845	Morocco trains more than 3,200 engineers and data scientists specialised in AI every year. But international competition for these profiles is fierce: salary offers from European and North American companies, combined with remote-working possibilities, create a talent exodus that weakens the local ecosystem.
+846	“Morocco does not need to reinvent AI, it needs to adapt it to its realities — agriculture, health, education — to make it a lever for inclusive development.” — Moroccan strategic vision
+847	The regulatory framework: between progress and gaps
+848	Morocco has a legal framework for personal data protection (law 09-08) and a dedicated authority (the CNDP). However, there is not yet any legislation specific to artificial intelligence. Questions of liability for autonomous systems, algorithmic bias and transparency of automated decisions remain largely unaddressed by Moroccan positive law.
+849	Key issues for Morocco
+850	Retain talent through competitive conditions and ambitious projects
+851	Develop AI applications suited to African realities (Darija, agriculture, rural health)
+852	Build a regulatory framework balanced between innovation and protection
+853	Strengthen South-South partnerships in R&amp;D and training
+854	Ensure data sovereignty and local hosting
+855	English is no longer an option, it is the indispensable passport to higher education and a career without borders.
+856	English for children: the key skill of the future — Neybras Family Magazine
+857	English for children: the key skill of the future
+858	A child does not learn a language by studying it academically from the start — they learn it by living it, through emotions and play. This truth, established by decades of research in cognitive linguistics, upends the way Moroccan families should approach learning English. For while French remains the language of administration and higher education in Morocco, English has become the indispensable passport to the best international programmes and to careers without borders.
+859	The learning timeline
+860	Ages 3 to 6: the golden age
+861	A young child's brain is an extraordinary phonetic sponge. Before age 6, it can absorb the accents and structures of a foreign language almost like a native, without conscious effort. This is the most precious window — and the most under-used by Moroccan families. Songs, cartoons in the original version and games are enough to lay solid foundations.
+862	Ages 6 to 10: structuring
+863	The child consolidates their vocabulary and begins to read and write in English. They gradually understand how the language works. Motivation remains the main driver: learning must stay anchored in the child's interests — sport, music, video games — to avoid dropping out.
+864	Age 10 and over: the academic stage
+865	Learning becomes more formal, with grammar, writing and preparation for certifications (Cambridge, TOEFL Junior). Intrinsic motivation is now decisive: a teenager who sees the concrete usefulness of English — for travelling, accessing content, talking with friends abroad — progresses much faster than a pupil who is forced.
+866	Effective immersion strategies
+867	Passive and active immersion
+868	Build English into everyday leisure: cartoons in the original version, upbeat music, podcasts for children, interactive games. The aim is to create a natural language bath, with no pressure to perform. At this stage, understanding always comes before speaking — that is normal and expected.
+869	Contextual repetition
+870	Use simple sentences at key moments of the day — meals, shower, bedtime — so that English becomes a practical language and not a school one. “Good morning”, “Are you hungry?”, “Time to sleep”: these language rituals anchored in daily life are far more effective than 2 hours of lessons at the weekend.
+871	Learning through play
+872	Flashcards, educational apps (Duolingo Kids, Khan Academy Kids), board games in English. Enjoyment must remain the main driver of memorisation. A child who has fun in English memorises without apparent effort — and comes back asking for more.
+873	Outside expertise
+874	Private lessons with native speakers or group workshops. Interacting with other children in English stimulates the need for real communication, which is the most powerful driver of language learning.
+875	“Regularity is the keystone of bilingualism. 15 minutes of daily exposure is more effective than 2 hours of isolated weekly lessons.” — Linguistic vision
+876	The 4 pitfalls to avoid
+877	Forcing a tired or reluctant child
+878	Learning under constraint creates lasting negative associations with the language. If the child resists, change approach rather than insisting. Motivation cannot be forced — it is cultivated.
+879	Too much grammar, not enough speaking
+880	The classic mistake of traditional teaching. Grammar is a tool, not an end. A child who speaks with mistakes but with confidence progresses much faster than a child who waits to master the rule before opening their mouth.
+881	Criticising the accent or correcting every mistake
+882	Nothing discourages a learner more effectively than being corrected systematically. Naturally rephrasing the correct sentence without stressing the mistake is a far more effective technique.
+883	Irregularity
+884	15 minutes a day, every day, is incomparably more effective than 3 hours at the weekend. Regularity is the first condition of bilingualism — before the method, before the teacher, before the budget.
+885	<strong>Will English disrupt learning French or Arabic?</strong> No. Studies in neurolinguistics show that young children's brains compartmentalise several languages perfectly. On the contrary, learning a third language stimulates brain plasticity and makes it easier to acquire the others.
+886	<strong>Can you teach a child without speaking English yourself?</strong> Yes, thanks to digital tools and outside tutors. The parent's role is to make resources accessible and to encourage the child in their efforts — not to master the language perfectly.
+887	<a1>Explore the Education section</a1>
+896	Feeding your family well in Morocco: 1,200 to 2,000 MAD of weekly groceries. Concrete strategies to balance nutritional quality and budget. Menu planning, bulk buying, seasonal produce, reducing food waste.
+897	Family nutrition in Morocco: eating well on a small budget 2026 — Neybras Family Magazine
+898	Family nutrition in Morocco: eating well on a small budget 2026
+899	&nbsp;37% of Moroccan families' budget goes on food. Yet eating well does not mean spending more. Food is the first spending item for Moroccan households. Between rising prices of basic goods, the temptation of fast food and lack of time, families struggle to reconcile nutritional balance and budget constraints. Yet traditional Moroccan cooking holds the keys to healthy, affordable eating.
+900	The picture: between inflation and imbalance
+901	According to the HCP (High Commission for Planning), food absorbs on average 37% of Moroccan households' budget, a rate that rises to 50% for the most modest households. Food inflation, particularly strong on vegetables, oils and dairy products, increases the pressure on middle-income families.
+902	At the same time, Morocco is going through a worrying nutritional transition. Childhood obesity has doubled in 15 years, type 2 diabetes is rising among young adults, and iron and vitamin D deficiencies remain endemic among children and pregnant women.
+903	Affordable Moroccan superfoods
+904	The richness of Moroccan gastronomy is a major nutritional asset. Pulses — lentils, chickpeas, broad beans — are sources of high-quality plant protein at a very low cost (8 to 15 MAD/kg). Moroccan olive oil, olives, dates, almonds and dried figs are nutrient-dense foods available locally.
+905	Planning the week's meals
+906	Meal planning is the most effective strategy for cutting both spending and food waste. Planning the week's 7 dinners and lunches on Friday evening, drawing up the matching shopping list and doing a single big shop on Saturday morning at the souk (market) can cut the food budget by 20 to 30%.
+907	Monday: pulses
+908	Lentil soup with seasonal vegetables, home-made wholemeal bread. Cost: ~35 MAD for 4 people.
+909	Wednesday: fish
+910	Grilled sardines, tomato-cucumber salad, rice. Cost: ~50 MAD for 4 people.
+911	Friday: tagine
+912	Chicken tagine with olives and preserved lemons, couscous. Cost: ~70 MAD for 4 people.
+913	“The best family cooking is the kind that nourishes the body without impoverishing the wallet. In Morocco, it already exists — it is our traditional cuisine.” — Moroccan culinary wisdom
+914	The pitfalls to avoid
+915	The first pitfall is the excessive use of ultra-processed products: factory biscuits, sugary drinks, frozen ready meals. Cheaper per unit, they cost more per kilo than raw products and contribute directly to obesity and diabetes.
+916	The second pitfall is food waste. Moroccan families throw away on average 13% of their food budget. Cooking the right quantities and reusing leftovers are simple, economical habits.
+917	10 tips for eating well on a small budget
+918	Buy seasonal vegetables at the souk rather than in supermarkets
+919	Replace red meat with pulses 3 times a week
+920	Batch-cook at the weekend for the week (soups, sauces, bases)
+921	Favour sardines and mackerel, rich in omega-3 and affordable
+922	Make bread and msemen (Moroccan flatbread) at home (3 times cheaper than buying)
+923	Freeze leftovers in individual portions for lunches
+924	Replace industrial juices with fresh seasonal fruit juices

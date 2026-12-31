@@ -20,7 +20,7 @@ const SITE = {
   },
   ga: 'G-E6F112PTL2',
   // Sampled directly from the real brand asset (site-dalal/images/Neybras Family Logo.png)
-  prune: '#7A5268'
+  prune: '#4A5FC9'
 };
 
 // ---- Build lookup maps ----
@@ -753,7 +753,7 @@ function buildArticlePage(post) {
   const img = imagePath(post.feature_image, true);
   const absImg = post.feature_image
     ? post.feature_image.replace('__GHOST_URL__/content/images/', `${SITE.domain}/images/content/`).replace(/\.(jpe?g|png)$/i, '.webp')
-    : `${SITE.domain}/images/favicon.svg`;
+    : `${SITE.domain}/images/favicon.png`;
   const body = rewriteContent(post.html, true);
   const related = allPosts.filter(p => p.id !== post.id && tag && (postTagByPostId.get(p.id) || []).some(t => t.id === tag.id)).slice(0, 2);
   const relatedHtml = related.map(p => articleCard(p, true)).join('\n');
@@ -772,7 +772,7 @@ function buildArticlePage(post) {
     publisher: {
       '@type': 'Organization',
       name: 'Neybras Publishing SARLAU',
-      logo: { '@type': 'ImageObject', url: `${SITE.domain}/images/favicon.svg` }
+      logo: { '@type': 'ImageObject', url: `${SITE.domain}/images/favicon.png` }
     },
     mainEntityOfPage: { '@type': 'WebPage', '@id': `${SITE.domain}/${canonicalPath}` }
   };
